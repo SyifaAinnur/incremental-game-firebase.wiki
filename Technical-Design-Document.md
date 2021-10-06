@@ -56,7 +56,27 @@ Mengunakan tap area agar feels bermain semakin terasa
 
 # 4.	Technical Design
 ## 4.1. Class Diagram
-[[image1.png]]
+[[https://github.com/SyifaAinnur/incremental-game-firebase/blob/setup-and-fire-analytics/image1.png]]
+## 4.2. Activity Diagram
+[[https://github.com/SyifaAinnur/incremental-game-firebase/blob/setup-and-fire-analytics/image2.png]]
+
+# 5.	Administrative Data
+## 5.1. Database
+Item |	Value |	Note |
+| ------ | ------ |------  |
+Google Firebase |	arwahitem01@gmail.com |	Akun yang digunakan untuk firebase|
+username| 	zerone	| Username untuk akun firebase| 
+Password	|aku123	|Password untuk akun Firebase|<br>
+
+# 6.	Reusable Codes
+-	GameManager.cs -> digunakan untuk pengaturan button, upgrade
+-	AchievementController.cs -> mengatur popup tingkatan, menambah notifikasi, dan kelas tingkat achievement
+-	TapText.cs -> digunakan untukl mengatur text saat clicking coin (saya kucing) tengah
+-	ResourceController.cs -> digunakan untuk mengatur prefabs, info gold dan collect
+-	AnalysisManager.cs -> digunakan untuk analsia siapa saja pengunjung game. 
+## 6.1. Module
+### 6.1.1. Description
+Modul ini dibuat untuk menggambarkan penugasan game incremental yang telah saya buat.
 
 
 
