@@ -12,3 +12,52 @@ Pada Game ini akan diimplementasikan beberapa fitur. Yaitu:
 -	Fitur penyimpanan local
 -	Fitur Penyimpanan berbasis Cloud
 
+# 2.	Technical Overview<br>
+## 2.1	Target System Requirements<br>
+-	Platform/OS: Android 4.1 API level 16
+-	RAM : 512MB
+## 2.2	Tools Used
+
+| Plugin | Tool | Use |
+| ------ | ------ |------  |
+| Prog | Unity |2018.3.3f1  |
+| Prog | Java SDK |JDK & JRE 1.8.0_301-b09  |
+| Prog | Firebase | -  |<br>
+
+## 2.3	Engines & Middleware
+Game ini dibuat menggunakan unity game engine project 2D (Unity2D), dan menggunakan Firebase sebagai database(Cloud storage).
+## 2.4	File Format
+| Type | Extension | Description |
+| ------ | ------ |------  |
+| Asset | .png |Asset sprite / gambar  |
+| Code | .cs |Extensi C# |
+| Audio | Mp3 | Musik untuk audio  |<br>
+
+## 2.5. Technical Code
+### 2.5.1 Technical Specification 
+Type	 | Description | 
+| ------ | ------ |
+Platform | Android Mobile | 
+Programming Language| 	C# | <br>
+
+# 3.	Technical Feature
+## 3.1. Auto Collect Gold 
+Koin akan menambah sendiri dikarenakan sudah diatur dengan 10% perdetik pendapatan Gold.
+### 3.1.1. Implementation 1 – Game Manager
+Game manager yang telah di set akan mengerjakan fungsi auto-collect tiap detik. Dalam functionnya, sudah ada penghitung gold dan juga ada ditambahkan ke property total gold.
+### 3.1.2 Selected Implementation
+Karena hanya hanya ada 1 implement, maka gunakan yang pertama
+## 3.2 Tap for Gold
+Pemain melakukan tapping pada area coin/yang telah disediakan untuk mendapatkan gold
+### 3.2.1 implementation 1 – Tap Area
+Tap Area diberikan agar dapat responsive dalam melakukan clicking
+### 3.2.2 Selected Implementation
+Mengunakan tap area agar feels bermain semakin terasa
+
+# 4.	Technical Design
+## 4.1. Class Diagram
+[[image1.png]]
+
+
+
+
