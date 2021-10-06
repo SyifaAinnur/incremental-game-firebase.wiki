@@ -1,4 +1,4 @@
-<a href="https://drive.google.com/file/d/18CCQ6t56YOav7LhDxnDpOzLfmBhseKhK/view?usp=sharing"> Technical Design Document </a>
+<a href="https://drive.google.com/file/d/1q7i9E-UQ884dBxMxPk2MBvc-ezj0W9Sf/view?usp=sharing"> Technical Design Document </a>
 
 # 1.	Introduction
 Incremental Games adalah sebuah game casual yang dimana memiliki goals yaitu mengupgrade setiap resource yang ada untuk selalu memajukan progress-nya. Cara meningkatkan progressnya agar bisa ke level selanjutnya adalah dengan melakukan tap tap untuk mendapatkan gold atau upgrade agar mendapat gold otomatis.<br>
