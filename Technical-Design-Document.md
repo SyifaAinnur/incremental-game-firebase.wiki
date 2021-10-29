@@ -58,7 +58,7 @@ Mengunakan tap area agar feels bermain semakin terasa
 ## 4.1. Class Diagram
 [[https://github.com/SyifaAinnur/incremental-game-firebase/blob/setup-and-fire-analytics/diagram1.png]]
 ## 4.2. Activity Diagram
-[[https://drive.google.com/file/d/197FVfe41sM4j7ZwJNV403HhWxMgE1grz/view?usp=sharing]]
+[[https://github.com/SyifaAinnur/incremental-game-firebase/blob/setup-and-fire-analytics/diagram2.png]]
 
 # 5.	Administrative Data
 ## 5.1. Database
