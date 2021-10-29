@@ -56,7 +56,7 @@ Mengunakan tap area agar feels bermain semakin terasa
 
 # 4.	Technical Design
 ## 4.1. Class Diagram
-[[https://drive.google.com/file/d/1rSOCCfdgO0z6oxJjZdr9LGQgmnuI8bIh/view?usp=sharing]]
+[[https://github.com/SyifaAinnur/incremental-game-firebase/blob/setup-and-fire-analytics/diagram1.png]]
 ## 4.2. Activity Diagram
 [[https://drive.google.com/file/d/197FVfe41sM4j7ZwJNV403HhWxMgE1grz/view?usp=sharing]]
 
