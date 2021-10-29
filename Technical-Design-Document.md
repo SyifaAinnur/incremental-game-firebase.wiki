@@ -69,11 +69,15 @@ username| 	zerone	| Username untuk akun firebase|
 Password	|aku123	|Password untuk akun Firebase|<br>
 
 # 6.	Reusable Codes
--	GameManager.cs -> digunakan untuk pengaturan button, upgrade
--	AchievementController.cs -> mengatur popup tingkatan, menambah notifikasi, dan kelas tingkat achievement
--	TapText.cs -> digunakan untukl mengatur text saat clicking coin tengah
--	ResourceController.cs -> digunakan untuk mengatur prefabs, info gold dan collect
--	AnalysisManager.cs -> digunakan untuk analsia siapa saja pengunjung game. 
+AchievementController.cs : Digunakan untuk mengatur achievement, menampilkan pop up notifikasi achievement, dan mengatur tipe-tipe achievement.
+
+ResourceController.cs : Digunakan untuk mengatur resource config, resource parent, resource prefab, tap text prefab, gold idon, gold info, dan auto collect info.
+
+TapText.cs : Digunakan untuk menampilkan teks ketika player meng-klik coin.
+
+GameManager.cs : Digunakan untuk mengatur resource button, image, deskripsi, upgrade cost, dan unlock cost.
+
+AnalysisManager.cs : Digunakan untuk menganalisis game dan para player yang sedang online.
 ## 6.1. Module
 ### 6.1.1. Description
 Modul ini dibuat untuk menggambarkan penugasan game incremental yang telah saya buat.
